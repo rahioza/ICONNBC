@@ -1,0 +1,23 @@
+{
+  "images" : [
+    {
+      "filename" : "SAL_app_2026_1242x2388 copy 2.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "filename" : "SAL_app_2026_1242x2388 copy.jpg",
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "filename" : "SAL_app_2026_1242x2388.jpg",
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

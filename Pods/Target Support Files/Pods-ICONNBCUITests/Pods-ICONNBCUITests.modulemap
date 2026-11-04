@@ -1,0 +1,6 @@
+framework module Pods_ICONNBCUITests {
+  umbrella header "Pods-ICONNBCUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
