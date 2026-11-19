@@ -10,14 +10,11 @@
 
 
 ## ✨ Features
-- User Login
-- Order Submit/View
-- Guest Order Submit/View
-- Edit Resident
-- View Kitchen Summary
-- View Order Report
-- View Charges Report
-- View/Print Order Receipt
+- Scan Ticket
+- View scanned Guest Details
+- View Namewise Guests details
+- View Tablewise Guests details
+- Check-In Guests
 
 ## 🛠 Technology Stack
 - **Language:** Swift
