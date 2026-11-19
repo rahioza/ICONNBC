@@ -97,6 +97,7 @@
 		4365571E225B0DFB00F06819 /* splash_1242x2688.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = splash_1242x2688.jpg; sourceTree = "<group>"; };
 		5960BD91DF0DE89F7C982D76 /* Pods-ICONNBC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ICONNBC.release.xcconfig"; path = "Pods/Target Support Files/Pods-ICONNBC/Pods-ICONNBC.release.xcconfig"; sourceTree = "<group>"; };
 		6CA8F50DB674676973945320 /* Pods-ICONNBC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ICONNBC.debug.xcconfig"; path = "Pods/Target Support Files/Pods-ICONNBC/Pods-ICONNBC.debug.xcconfig"; sourceTree = "<group>"; };
+		841DBE0930AF395000C081CA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
 		84231E5A2FFF7AD1008D30A6 /* ScannerViewConroller_new.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerViewConroller_new.swift; sourceTree = "<group>"; };
 		84231E5B2FFF7AD1008D30A6 /* ScannerViewConroller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScannerViewConroller.swift; sourceTree = "<group>"; };
 		84832F0730060BCB0077BEC5 /* SingleTableMemberListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingleTableMemberListViewController.swift; sourceTree = "<group>"; };
@@ -204,6 +205,7 @@
 		43608E9C22520E8300B1796D = {
 			isa = PBXGroup;
 			children = (
+				841DBE0930AF395000C081CA /* README.md */,
 				43608EA722520E8300B1796D /* ICONNBC */,
 				43608EBC22520E8E00B1796D /* ICONNBCTests */,
 				43608EC722520E8E00B1796D /* ICONNBCUITests */,
